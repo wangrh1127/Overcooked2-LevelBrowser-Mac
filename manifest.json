@@ -1,0 +1,793 @@
+{
+  "Campaign/Campaign.cs": {
+    "result": "c05ed9e62c62f36877116ccdc0888b43d4137da81d2903badd7180317e58ccf5",
+    "source": "c05ed9e62c62f36877116ccdc0888b43d4137da81d2903badd7180317e58ccf5"
+  },
+  "Campaign/EarlyFourStars.cs": {
+    "result": "3ebfd3d5989b7c4acefff2a9276d170531027551403668bdd24e107c10b5ac64",
+    "source": "3ebfd3d5989b7c4acefff2a9276d170531027551403668bdd24e107c10b5ac64"
+  },
+  "Campaign/LevelFlow.cs": {
+    "result": "a8ea6860af00fb187bd28a1d80e94af7c3016257d76a7e7428680c2948859624",
+    "source": "4ff5ff9f4507ffe6bcb64b7c1574ebee94061b1f56d1ae1570507e2db2ad5457",
+    "edits": [
+      {
+        "line": 134,
+        "remove": 0,
+        "insert": [
+          "            diyResultKey=null;\n"
+        ]
+      },
+      {
+        "line": 161,
+        "remove": 0,
+        "insert": [
+          "                else OfferNext(key);\n"
+        ]
+      }
+    ]
+  },
+  "Campaign/MapBrowser.cs": {
+    "result": "7bf97ecf61c953e419ea325b9f23769d81a4690d1cfb2ef8f491a669a1a88dd7",
+    "source": "8e08abe8ae55e6f326de9ac46ea41a861509b2fc231a0b7539a14ed1025605f8",
+    "edits": [
+      {
+        "line": 143,
+        "remove": 0,
+        "insert": [
+          "                var restoredKey=b.returnKey;\n"
+        ]
+      },
+      {
+        "line": 144,
+        "remove": 0,
+        "insert": [
+          "                bool filtered=b.Filtering;\n",
+          "                b.progressFilter=ProgressFilter.All;\n"
+        ]
+      },
+      {
+        "line": 145,
+        "remove": 0,
+        "insert": [
+          "                else if (filtered)\n",
+          "                {\n",
+          "                    b.SelectGroup(b.group);\n",
+          "                    b.index=Math.Max(0,b.rows.FindIndex(l=>l.Key==restoredKey));\n",
+          "                }\n"
+        ]
+      },
+      {
+        "line": 147,
+        "remove": 0,
+        "insert": [
+          "                if (!b.mapSaveNotice) b.OfferNext(restoredKey);\n"
+        ]
+      }
+    ]
+  },
+  "Campaign/MapPreview.cs": {
+    "result": "30681ccef7fbc2b773192105e316da96f73c64dbb89547b11f7baa4ebaa8d18f",
+    "source": "30681ccef7fbc2b773192105e316da96f73c64dbb89547b11f7baa4ebaa8d18f"
+  },
+  "Campaign/RoundReturn.cs": {
+    "result": "cc6c4f2d39da58cac4005a91005f77783c2b7b964b27a9fca652e16048afa673",
+    "source": "c95d9a42d3b751ee3d414c7bbaffcb132d4c949e5e30acf69f8bd144e9abbbb0",
+    "edits": [
+      {
+        "line": 26,
+        "remove": 0,
+        "insert": [
+          "            TrackLocation(level,!InDiy&&group==0&&!TeamPage);\n",
+          "            SaveLocation();\n"
+        ]
+      },
+      {
+        "line": 192,
+        "remove": 0,
+        "insert": [
+          "                b.diyResultKey=null;\n"
+        ]
+      }
+    ]
+  },
+  "Campaign/Selection.cs": {
+    "result": "35afc08e459c15e6af0955c28adb75faec1900df320c34fe187ebd337a5d4bab",
+    "source": "35afc08e459c15e6af0955c28adb75faec1900df320c34fe187ebd337a5d4bab"
+  },
+  "Campaign/StoryProgress.cs": {
+    "result": "86a7ddaf57049192176de8f85bf0f6ac35622ed83f761b4e240662fc05044c15",
+    "source": "86a7ddaf57049192176de8f85bf0f6ac35622ed83f761b4e240662fc05044c15"
+  },
+  "Levels/CardState.cs": {
+    "result": "b302f730c7c6363e97326c01a5a1c65dd4f83b79aad0a91c6c46e838ae3ecb9f",
+    "source": "b302f730c7c6363e97326c01a5a1c65dd4f83b79aad0a91c6c46e838ae3ecb9f"
+  },
+  "Levels/Catalog.cs": {
+    "result": "c5d1e59b7b4f7aa63a8b8245fb8540821a54a5245de48f796edfb5850cd05504",
+    "source": "c5d1e59b7b4f7aa63a8b8245fb8540821a54a5245de48f796edfb5850cd05504"
+  },
+  "Levels/DiyCatalogIdentity.cs": {
+    "result": "be887e8bc883fdfce21f2f4d5b2b9aae23febcedfd4012f2d90f9b3363e89ec0",
+    "source": "be887e8bc883fdfce21f2f4d5b2b9aae23febcedfd4012f2d90f9b3363e89ec0"
+  },
+  "Levels/DiyLibrary.cs": {
+    "result": "a851a9c8d56e6bad40d6ab319958f492fa7f3cc55d8152ba69a51ffc314da61e",
+    "source": "a851a9c8d56e6bad40d6ab319958f492fa7f3cc55d8152ba69a51ffc314da61e"
+  },
+  "Levels/DiyModes.cs": {
+    "result": "15fc51a1a01201f6994934f136a59fc067aa44706b21a36122265872fe6b7a8c",
+    "source": "15fc51a1a01201f6994934f136a59fc067aa44706b21a36122265872fe6b7a8c"
+  },
+  "Levels/DiyProgress.cs": {
+    "result": "6dc767542920448869fbc1459d807f010111c437fa592582ff77485fbcfe97b4",
+    "source": "6dc767542920448869fbc1459d807f010111c437fa592582ff77485fbcfe97b4"
+  },
+  "Levels/DiyTimes.cs": {
+    "result": "856e671236ba5df1c81b00196c3a053a39e545b0ce60681f1c0595459134ba2a",
+    "source": "856e671236ba5df1c81b00196c3a053a39e545b0ce60681f1c0595459134ba2a"
+  },
+  "Levels/Favorites.cs": {
+    "result": "cda0c4c90f2e7ea460703fa4644bd25ffaea3963543529dc5a3522b5220b0433",
+    "source": "74da894cb591f308086c60f7f095f379529d3d5a9e2eded9c9291782d345fdd2",
+    "edits": [
+      {
+        "line": 70,
+        "remove": 0,
+        "insert": [
+          "            var result=UnfilteredLevels(n);\n",
+          "            if (Filtering && (n!=0||favoriteFilter!=TeamFilter)) result.RemoveAll(l=>!MatchesProgress(l));\n",
+          "            return result;\n",
+          "        }\n",
+          "\n",
+          "        List<Level> UnfilteredLevels(int n)\n",
+          "        {\n"
+        ]
+      }
+    ]
+  },
+  "Levels/Progress.cs": {
+    "result": "906700c57a7dc88ef660aed4a4f11fecda171a8f6912907d8ac27fb0ae646f8e",
+    "source": "906700c57a7dc88ef660aed4a4f11fecda171a8f6912907d8ac27fb0ae646f8e"
+  },
+  "Levels/ProgressRules.cs": {
+    "result": "38b556c3cd49ec519f9d8d265620e18c3e8c9f2c442ffd86cdc45cd4102a3fe4"
+  },
+  "Levels/RandomPool.cs": {
+    "result": "91b7db74837c98562364d852401331c76de2de11c75c2b97d31368455c6cb6f6",
+    "source": "91b7db74837c98562364d852401331c76de2de11c75c2b97d31368455c6cb6f6"
+  },
+  "Multiplayer/CollectionView.cs": {
+    "result": "4ae870e289b858092664fdbb5a8664431ee646e76ad310a99d6897958a0559d1",
+    "source": "4ae870e289b858092664fdbb5a8664431ee646e76ad310a99d6897958a0559d1"
+  },
+  "Multiplayer/DiyCatalogSync.cs": {
+    "result": "505b6a574ac4e8f51f71196a3a9e4678e9b532fa1fd04d82bd65fb12c266a08e",
+    "source": "505b6a574ac4e8f51f71196a3a9e4678e9b532fa1fd04d82bd65fb12c266a08e"
+  },
+  "Multiplayer/DiyModeSync.cs": {
+    "result": "3249adcf4483483d6f308edee585d876560d22b3fbce5d5e6b593c3303d4b9a0",
+    "source": "3249adcf4483483d6f308edee585d876560d22b3fbce5d5e6b593c3303d4b9a0"
+  },
+  "Multiplayer/DiyView.cs": {
+    "result": "99a97e34072e10e995131dac3a9e7c5faa5c5dcd17644aebd19e89a6e7cbba07",
+    "source": "99a97e34072e10e995131dac3a9e7c5faa5c5dcd17644aebd19e89a6e7cbba07"
+  },
+  "Multiplayer/FavoriteView.cs": {
+    "result": "55611680924512972ddca581a0e690cfe8a9e922bfe67dfa87d86177c7fade62",
+    "source": "55611680924512972ddca581a0e690cfe8a9e922bfe67dfa87d86177c7fade62"
+  },
+  "Multiplayer/FreeBrowse.cs": {
+    "result": "3324b8843354f2de7ded517e5bc9675b1b33694edf21fddc9171c5ba380999a6",
+    "source": "3324b8843354f2de7ded517e5bc9675b1b33694edf21fddc9171c5ba380999a6"
+  },
+  "Multiplayer/GuestPreview.cs": {
+    "result": "4656d8d282cc3a68d780f6fd121b51958e9f40d99497b66875b9f8ca38dc8e2c",
+    "source": "4656d8d282cc3a68d780f6fd121b51958e9f40d99497b66875b9f8ca38dc8e2c"
+  },
+  "Multiplayer/HostList.cs": {
+    "result": "aab700b0610fcf39f3decb2db6d6f824c50113058157155ac2e47ee095fda562",
+    "source": "aab700b0610fcf39f3decb2db6d6f824c50113058157155ac2e47ee095fda562"
+  },
+  "Multiplayer/Lobby.cs": {
+    "result": "5b468e376b5c2aae87f78f400a2e7db33844eba60c8f2c1f4b37eb53c59d950a",
+    "source": "cf1557c646b3a66a230ac1bec8d000904abd73eba7ea24bfa170727dedeff0cf",
+    "edits": [
+      {
+        "line": 206,
+        "remove": 1,
+        "insert": [
+          "            foreach (var level in group>0&&Filtering?packs[group].Levels:rows)\n"
+        ]
+      }
+    ]
+  },
+  "Multiplayer/LobbyDiagnostics.cs": {
+    "result": "e52aff7c06a53ba4eb9d5e21558fc50820a73435381bcd471af28733f603043e",
+    "source": "e52aff7c06a53ba4eb9d5e21558fc50820a73435381bcd471af28733f603043e"
+  },
+  "Multiplayer/ModVersions.cs": {
+    "result": "d7d219e22e59028edeec6ccffe5561949a4dc541fe9886931eed81dcff750967",
+    "source": "d7d219e22e59028edeec6ccffe5561949a4dc541fe9886931eed81dcff750967"
+  },
+  "Multiplayer/Preparation.cs": {
+    "result": "0b91940f89539eefce88e2c9b2054e4a3eb2ebef13526b46707e3a53189103c9",
+    "source": "0b91940f89539eefce88e2c9b2054e4a3eb2ebef13526b46707e3a53189103c9"
+  },
+  "Multiplayer/Recommendations.cs": {
+    "result": "d30287a36cb61dd093b8dd0e136087f3e8b82c12000262726b0f48c1a1204647",
+    "source": "d30287a36cb61dd093b8dd0e136087f3e8b82c12000262726b0f48c1a1204647"
+  },
+  "Multiplayer/RoomTransfer.cs": {
+    "result": "f8fe068d295a2f83d1d053146bc007e9ab44c3e3dfc3435205e775a06d676f67",
+    "source": "f8fe068d295a2f83d1d053146bc007e9ab44c3e3dfc3435205e775a06d676f67"
+  },
+  "Multiplayer/ScoreCache.cs": {
+    "result": "920b07a97a1b2e3353eebeceaa1ed353a2ddb9f752173b09c0bbde2703c56a79",
+    "source": "920b07a97a1b2e3353eebeceaa1ed353a2ddb9f752173b09c0bbde2703c56a79"
+  },
+  "Plugin/Browser.cs": {
+    "result": "7127c54b6f7df5781fc5ddf4df0d1e519895d700d8a0ef0b8c54172deb1564bc",
+    "source": "c60e3e08610d16c55e4e84f3c0bc7ce57de2261bbc153f2488a6057dab63a3a2",
+    "edits": [
+      {
+        "line": 91,
+        "remove": 0,
+        "insert": [
+          "            BindLocation();\n"
+        ]
+      },
+      {
+        "line": 218,
+        "remove": 0,
+        "insert": [
+          "                progressFilter=ProgressFilter.All;\n"
+        ]
+      },
+      {
+        "line": 221,
+        "remove": 0,
+        "insert": [
+          "                bool fromPins=false;\n",
+          "                var resume=restoreKey==null?LastSelection(out fromPins):null;\n"
+        ]
+      },
+      {
+        "line": 228,
+        "remove": 0,
+        "insert": [
+          "                if (resume!=null)\n",
+          "                    selected=fromPins?0:resume.IsDiy?1:packs.IndexOf(resume.Pack);\n"
+        ]
+      },
+      {
+        "line": 229,
+        "remove": 1,
+        "insert": [
+          "                if (resume!=null)\n",
+          "                {\n",
+          "                    mode=GameModes.Kind.Campaign;\n",
+          "                    index=Math.Max(0,rows.FindIndex(l=>l.Key==resume.Key));\n",
+          "                }\n",
+          "                else if (restoreKey == null)\n"
+        ]
+      },
+      {
+        "line": 240,
+        "remove": 1,
+        "insert": [
+          "                Show(InitialSource(initialFocus.Value,DiyLibrary.Installed,restoreKey!=null||resume!=null));\n",
+          "                if (resume!=null&&visible)\n",
+          "                {\n",
+          "                    if (resume.IsDiy&&!fromPins) panel.GoToKitchen(resume.Key);\n",
+          "                    if (Target?.Key==resume.Key) Logger.LogInfo(\"[Resume] Restored \"+resume.Name);\n",
+          "                }\n"
+        ]
+      },
+      {
+        "line": 261,
+        "remove": 0,
+        "insert": [
+          "            SaveLocation();\n"
+        ]
+      }
+    ]
+  },
+  "Plugin/ConfigSettings.cs": {
+    "result": "36b76f1dab953eae98811222ca12547b5f896e46e0900261aed7e16c99f45fdd",
+    "source": "36b76f1dab953eae98811222ca12547b5f896e46e0900261aed7e16c99f45fdd"
+  },
+  "UI/BrowserInput.cs": {
+    "result": "b0c001d5bb3ba02746d901e71ca85d8f2e2579085d989c4036e28e4c1d7a245d",
+    "source": "b0c001d5bb3ba02746d901e71ca85d8f2e2579085d989c4036e28e4c1d7a245d"
+  },
+  "UI/CardScroll.cs": {
+    "result": "d85a575be8f6372216d9ed0e190e5072f9cd2264a9d8737ed450ddbabac0ab5a",
+    "source": "d85a575be8f6372216d9ed0e190e5072f9cd2264a9d8737ed450ddbabac0ab5a"
+  },
+  "UI/ChefButton.cs": {
+    "result": "b4c53e796c25a605983ae4afa2f6ff0c4844c2e524934af2b7642cc02fc8f7de",
+    "source": "b200caaf8326f68d1ea870a1e198dbaa20e5cd3abcb85c35fb454ee3e3fe69f7",
+    "edits": [
+      {
+        "line": 34,
+        "remove": 2,
+        "insert": [
+          "                Place(slotTitle.transform,1292,77,143,57);\n",
+          "                chefButton=Tab(surface,\"ChangeChef\",Words.Get(Word.ChangeChef),1440,77,110,true,\n"
+        ]
+      },
+      {
+        "line": 69,
+        "remove": 1,
+        "insert": [
+          "                    selectOnLeft=browser.GuestView?sources[Source]:progressButton,\n"
+        ]
+      }
+    ]
+  },
+  "UI/DiyPanel.cs": {
+    "result": "d150a3287caf4c95988a9b0aa5be6147d768db105fc97b45f7281c9b99d3b142",
+    "source": "db7f8482cfb558f75746ff3a29a8b6ba4564c127dca64c46f819c08cddd6ee36",
+    "edits": [
+      {
+        "line": 428,
+        "remove": 0,
+        "insert": [
+          "                if (!stack&&browser.Filtering) items=items.FindAll(browser.MatchesDiy);\n"
+        ]
+      },
+      {
+        "line": 431,
+        "remove": 1,
+        "insert": [
+          "                    string amount=kitchenQuery.Length==0&&!browser.Filtering?Words.Levels(count,true):\n"
+        ]
+      }
+    ]
+  },
+  "UI/FavoritePanel.cs": {
+    "result": "eb2d174fdcdf8bd8568b37568da5b5ba31bc74ecd8966055202c2fced46e7611",
+    "source": "796f506e8a777f13b6dcab2690b160a0c77e37affa38f6fe00420831bce9a594",
+    "edits": [
+      {
+        "line": 19,
+        "remove": 1,
+        "insert": [
+          "                // A tilted enamel pin with a white die-cut edge. Keep the full\n",
+          "                // rectangular hit target so a click never falls through to Play.\n",
+          "                var pin=Box(parent,\"Favorite\",253,12,43,43,0,Color.clear);\n"
+        ]
+      },
+      {
+        "line": 21,
+        "remove": 1,
+        "insert": [
+          "                var sticker=Box(pin.transform,\"Shadow\",1,3,41,41,0,Rgb(0x102d47,185),null,PanelGraphic.Shape.Heart);\n",
+          "                sticker.transform.localRotation=Quaternion.Euler(0,0,-9);\n",
+          "                Box(sticker.transform,\"Trim\",0,-2,41,41,0,Color.white,Rgb(0xfff3dc),PanelGraphic.Shape.Heart);\n",
+          "                Box(sticker.transform,\"Bevel\",3,-.5f,35,35,0,Rgb(0x38546b),Rgb(0x243d55),PanelGraphic.Shape.Heart);\n",
+          "                var heart=Box(sticker.transform,\"Heart\",4.5f,.7f,32,31,0,Deep,null,PanelGraphic.Shape.Heart);\n",
+          "                var shine=Box(heart.transform,\"Glint\",4,5,8,4,2,Rgb(0xffffff,220),Rgb(0xffffff,135));\n",
+          "                shine.transform.localRotation=Quaternion.Euler(0,0,31);\n"
+        ]
+      },
+      {
+        "line": 28,
+        "remove": 1,
+        "insert": [
+          "                heart.Fill(favorite?Rgb(0xff8780):Rgb(0xdaf3fa),favorite?Rgb(0xd92440):Rgb(0x699ab8));\n"
+        ]
+      },
+      {
+        "line": 137,
+        "remove": 1,
+        "insert": [
+          "                bool empty=(active||browser.Filtering)&&browser.rows.Count==0;\n"
+        ]
+      },
+      {
+        "line": 141,
+        "remove": 1,
+        "insert": [
+          "                    bool help=active&&!browser.Filtering&&!browser.watching&&!browser.TeamPage&&browser.pins.Count==0&&!TextFavorite;\n"
+        ]
+      },
+      {
+        "line": 143,
+        "remove": 1,
+        "insert": [
+          "                    Label(emptyFavorites,browser.Filtering?Words.Get(Word.NoMatchingLevels):browser.watching?Words.Get(Word.FollowingHost):help?\"\":!browser.TeamPage&&browser.pins.Count==0?\n"
+        ]
+      }
+    ]
+  },
+  "UI/GuestWindow.cs": {
+    "result": "8511287f6b29a122dcb65270e44b425196230568d6ae348ff5fdfc736435c70c",
+    "source": "8511287f6b29a122dcb65270e44b425196230568d6ae348ff5fdfc736435c70c"
+  },
+  "UI/Language.cs": {
+    "result": "b677911fac38b50497775940df34627d4810e762a545fdb74c4a556a5577e7de",
+    "source": "b677911fac38b50497775940df34627d4810e762a545fdb74c4a556a5577e7de"
+  },
+  "UI/LastKitchen.cs": {
+    "result": "989030e87f282cebbdf0f8ef9b5a8e0c526f40d9a978564f1466d5aad66a2685"
+  },
+  "UI/LaunchWait.cs": {
+    "result": "bc70da2d792eb0bab149dac6032e83bfda331d223968ec5fe781b390fce8eecc",
+    "source": "bc70da2d792eb0bab149dac6032e83bfda331d223968ec5fe781b390fce8eecc"
+  },
+  "UI/Legend.cs": {
+    "result": "49228ffde0f1750f4f558321b1d3d59e0b48b7dce1e3346692a21af904484899",
+    "source": "49228ffde0f1750f4f558321b1d3d59e0b48b7dce1e3346692a21af904484899"
+  },
+  "UI/LevelHeader.cs": {
+    "result": "72eb51cdd62939f01ea526320d574151f649574b9870f3e0bd211c219d7329e2",
+    "source": "8eb97dbc15dfef3ebf247e875f86cf7bdaecdd2490577ba80fe85303f92b99ee",
+    "edits": [
+      {
+        "line": 175,
+        "remove": 1,
+        "insert": [
+          "                var right=chefButton?chefButton:enabled?modeButton:null;\n",
+          "                tab.selectOnRight=browser.GuestView?right:progressButton;\n",
+          "                progressButton.navigation=new Navigation {\n",
+          "                    mode=Navigation.Mode.Explicit,selectOnLeft=sources[Source],selectOnRight=right,\n",
+          "                    selectOnDown=Diy?searchButton:FavoriteNavigationTarget()\n",
+          "                };\n"
+        ]
+      },
+      {
+        "line": 179,
+        "remove": 1,
+        "insert": [
+          "                    mode=Navigation.Mode.Explicit,selectOnLeft=chefButton?chefButton:browser.GuestView?source:progressButton,\n"
+        ]
+      }
+    ]
+  },
+  "UI/NativePanel.cs": {
+    "result": "2c573f1435e676f3c8cba45e887e7ba1935c386a77461915b9d60d915770bab4",
+    "source": "ee46525a9844f097361d17245c45876bee870e59bebbbcd1b0b3b8fd50137ca7",
+    "edits": [
+      {
+        "line": 307,
+        "remove": 0,
+        "insert": [
+          "                BindStarArt();\n"
+        ]
+      },
+      {
+        "line": 340,
+        "remove": 0,
+        "insert": [
+          "                CreateProgressFilter(board);\n",
+          "                CreateNextPrompt(board);\n"
+        ]
+      },
+      {
+        "line": 403,
+        "remove": 1,
+        "insert": [
+          "            readonly StarStrip[,] medalStrips=new StarStrip[5,5];\n"
+        ]
+      },
+      {
+        "line": 434,
+        "remove": 2,
+        "insert": [
+          "                        medalStrips[col,row]=new StarStrip(starArt,tile.transform,(w-4)/2,49,.52f);\n",
+          "                        medalStrips[col,row].Show(0);\n"
+        ]
+      },
+      {
+        "line": 456,
+        "remove": 1,
+        "insert": [
+          "                slotTitle=TextAt(surface,1296,77,258,57,25);\n"
+        ]
+      },
+      {
+        "line": 521,
+        "remove": 1,
+        "insert": [
+          "                        medalStrips[col,row]?.Center((width-4)/2,49,Math.Min(.75f,(width-10)/124f));\n"
+        ]
+      },
+      {
+        "line": 542,
+        "remove": 3,
+        "insert": [
+          "                        var strip=medalStrips[col,row];\n",
+          "                        int count=score?.Stars??0;\n",
+          "                        if (resize || count!=strip.Rating || resetMedals)\n"
+        ]
+      },
+      {
+        "line": 546,
+        "remove": 2,
+        "insert": [
+          "                            strip.Show(count);\n",
+          "                            Place(text.transform,2,count==0?0:1,width-8,count==0?68:34);\n"
+        ]
+      },
+      {
+        "line": 597,
+        "remove": 1,
+        "insert": [
+          "                internal PanelGraphic photo, shade, face, heart, availability, hordePill, fold, depth;\n"
+        ]
+      },
+      {
+        "line": 599,
+        "remove": 1,
+        "insert": [
+          "                internal StarStrip stars;\n"
+        ]
+      },
+      {
+        "line": 605,
+        "remove": 0,
+        "insert": [
+          "                    var edge=active?(focused?Rust:Deep):Rgb(0x6595b3);\n",
+          "                    depth.Fill(edge,edge);\n",
+          "                    fold.Fill(active&&focused?Rgb(0xffda89):Color.white,\n",
+          "                              active&&focused?Rgb(0xffad3e):Rgb(0xacd6e9));\n"
+        ]
+      },
+      {
+        "line": 606,
+        "remove": 7,
+        "insert": [
+          "                    stars?.Show(rating,true);\n"
+        ]
+      },
+      {
+        "line": 621,
+        "remove": 1,
+        "insert": [
+          "                t.localScale=Vector3.one*PaperMotion.Rest;\n",
+          "                float cut=t.GetSiblingIndex()%3;\n",
+          "                card.depth=Box(t,\"Shadow\",0,5,CardWidth,CardHeight,cut,Deep,null,PanelGraphic.Shape.Paper);\n",
+          "                card.depth.transform.SetAsFirstSibling();\n",
+          "                var border=Box(t,\"Paper\",0,0,CardWidth,CardHeight,cut,Color.white,Rgb(0xf8f3ec),PanelGraphic.Shape.Paper);\n",
+          "                border.transform.SetSiblingIndex(1);\n",
+          "                card.face=Box(t,\"Face\",3,3,CardWidth-6,CardHeight-6,cut,Color.white,Ice,PanelGraphic.Shape.Paper);\n",
+          "                card.face.transform.SetSiblingIndex(2);\n",
+          "                card.face.raycastTarget=true;\n",
+          "                button.targetGraphic=card.face;\n",
+          "                card.fold=Box(t,\"Fold\",CardWidth-20,CardHeight-20,18,18,0,Color.white,Ice,PanelGraphic.Shape.Fold);\n",
+          "                Box(t,\"FoldShade\",CardWidth-23,CardHeight-21,19,18,0,Rgb(0x23466a,67),Rgb(0x23466a,8),\n",
+          "                    PanelGraphic.Shape.Fold).transform.SetSiblingIndex(card.fold.transform.GetSiblingIndex());\n"
+        ]
+      },
+      {
+        "line": 624,
+        "remove": 1,
+        "insert": [
+          "                Place(card.title.transform,15,177,CardWidth-42,38);\n"
+        ]
+      },
+      {
+        "line": 627,
+        "remove": 1,
+        "insert": [
+          "                card.photo=Box(t,\"Kitchen\",8,8,PhotoWidth,PhotoHeight,4,Color.white);\n"
+        ]
+      },
+      {
+        "line": 631,
+        "remove": 7,
+        "insert": [
+          "                    card.stars=new StarStrip(starArt,t,233,153,1);\n"
+        ]
+      },
+      {
+        "line": 648,
+        "remove": 1,
+        "insert": [
+          "                    card.shade=Box(t,\"Locked\",8,8,PhotoWidth,PhotoHeight,4,\n"
+        ]
+      },
+      {
+        "line": 877,
+        "remove": 1,
+        "insert": [
+          "                if (levels.Count>0 && keep == null && !InputBlocked) kitchens.ResetSelection(true);\n"
+        ]
+      },
+      {
+        "line": 892,
+        "remove": 0,
+        "insert": [
+          "                RefreshProgressFilter();\n"
+        ]
+      },
+      {
+        "line": 906,
+        "remove": 0,
+        "insert": [
+          "                AnimateSelection();\n"
+        ]
+      },
+      {
+        "line": 949,
+        "remove": 1,
+        "insert": [
+          "                    Label(heading,current==null?b.packs[b.group].Name:current.Pack.Name+\"  \"+current.Name);\n"
+        ]
+      }
+    ]
+  },
+  "UI/NextKitchen.cs": {
+    "result": "0ea2236fcce9d02ea2e40de458c1b882b0d3b30459c43b187e91035f50cd09c1"
+  },
+  "UI/PanelGraphic.cs": {
+    "result": "edaf3a7cc29b7a7cef22be1cfac7bbe098f4b54c4a0085d171b069a6c5ab98ce",
+    "source": "c75542916ab52b1aaa0b60098aeb2a8587e386b738372e54f7ff0d7aba51e053",
+    "edits": [
+      {
+        "line": 10,
+        "remove": 1,
+        "insert": [
+          "        internal enum Shape { Box, Star, Heart, Search, Gear, Paper, Fold }\n"
+        ]
+      },
+      {
+        "line": 38,
+        "remove": 0,
+        "insert": [
+          "            if (shape==Shape.Paper || shape==Shape.Fold) { Paper(mesh,box); return; }\n"
+        ]
+      },
+      {
+        "line": 99,
+        "remove": 0,
+        "insert": [
+          "            }\n",
+          "        }\n",
+          "\n",
+          "        // Coordinates in the paper's own frame. The small bites stay at the\n",
+          "        // perimeter, away from the photo. The bottom-right corner turns up.\n",
+          "        void Paper(VertexHelper mesh,Rect b)\n",
+          "        {\n",
+          "            var uv=new Vector4(0,0,1,1);\n",
+          "            float l=b.xMin,r=b.xMax,t=b.yMax,d=b.yMin;\n",
+          "            if (shape==Shape.Fold)\n",
+          "            {\n",
+          "                mesh.AddVert(new Vector2(l,t),color,Vector2.zero);\n",
+          "                mesh.AddVert(new Vector2(r,t-1),bottom,Vector2.zero);\n",
+          "                mesh.AddVert(new Vector2(l+1,d),bottom,Vector2.zero);\n",
+          "                mesh.AddTriangle(0,1,2);\n",
+          "                return;\n",
+          "            }\n",
+          "            float nick=b.width*(.24f+.09f*radius);\n",
+          "            float tear=b.width*(.6f+.08f*radius);\n",
+          "            var edge=new [] {\n",
+          "                new Vector2(l+1,t-2),new Vector2(l+nick-6,t-1),\n",
+          "                new Vector2(l+nick,t-4),new Vector2(l+nick+6,t-1),\n",
+          "                new Vector2(r-34,t),new Vector2(r-1,t-1),\n",
+          "                new Vector2(r,b.center.y+17),new Vector2(r-4,b.center.y+12),\n",
+          "                new Vector2(r,b.center.y+8),new Vector2(r-2,d+19),\n",
+          "                new Vector2(r-19,d+2),new Vector2(l+tear+6,d+1),\n",
+          "                new Vector2(l+tear,d+4),new Vector2(l+tear-5,d+1),\n",
+          "                new Vector2(l+13,d),new Vector2(l+2,d+1),new Vector2(l,b.center.y-19)\n",
+          "            };\n",
+          "            Point(mesh,b,uv,b.center,false);\n",
+          "            for (int i=0;i<edge.Length;i++)\n",
+          "            {\n",
+          "                Vector2 v=edge[i];\n",
+          "                Point(mesh,b,uv,v,false);\n",
+          "                Point(mesh,b,uv,v+(v-b.center).normalized*1.18f,true);\n",
+          "            }\n",
+          "            for (int i=0;i<edge.Length;i++)\n",
+          "            {\n",
+          "                int a=1+2*i,z=1+2*((i+1)%edge.Length);\n",
+          "                mesh.AddTriangle(0,a,z);\n",
+          "                mesh.AddTriangle(a,a+1,z);\n",
+          "                mesh.AddTriangle(z,a+1,z+1);\n"
+        ]
+      }
+    ]
+  },
+  "UI/PaperMotion.cs": {
+    "result": "46811464af80b46a876ea384ee7ef1af1b2911d8b405a00a9a6fc914c750b766"
+  },
+  "UI/ProgressFilter.cs": {
+    "result": "c75d5fbe323fe5fe929687a68b4fbae55813bbb7df6153f180931e3643d5133f"
+  },
+  "UI/Prompts.cs": {
+    "result": "9c0e0c88176792715654ca9962322cdbbee2d318480c8f5718e22e74c5aa2672",
+    "source": "cbdd8fd2c3172fc51812060c18e62567de6ccf2a50aeb06569125141c3ff79b9",
+    "edits": [
+      {
+        "line": 22,
+        "remove": 0,
+        "insert": [
+          "            readonly StarStrip[] slotStars=new StarStrip[3];\n"
+        ]
+      },
+      {
+        "line": 79,
+        "remove": 0,
+        "insert": [
+          "                    slotStars[i]=new StarStrip(starArt,slotOptions[i].transform,451,28.5f,1);\n",
+          "                    slotStars[i].Show(0);\n"
+        ]
+      },
+      {
+        "line": 87,
+        "remove": 0,
+        "insert": [
+          "                activePrompt.transform.SetAsLastSibling();\n"
+        ]
+      },
+      {
+        "line": 159,
+        "remove": 1,
+        "insert": [
+          "                        score.Points;\n",
+          "                    int count=score?.Stars??0;\n",
+          "                    slotStars[i].Show(count);\n",
+          "                    Place(slotLabels[i].transform,6,1,count==0?524:374,55);\n"
+        ]
+      },
+      {
+        "line": 177,
+        "remove": 0,
+        "insert": [
+          "                else if (browser.Filtering) ApplyProgress(browser.progressFilter);\n"
+        ]
+      }
+    ]
+  },
+  "UI/RandomPanel.cs": {
+    "result": "bc73301e494aae6723118adc66a3ab09b9ecb1a6f6fb73137c74fdea26ad1c29",
+    "source": "ee95adeb8441c995c6bb47deb297066efb5c1d9405627f7aac045eb7af16dce5",
+    "edits": [
+      {
+        "line": 77,
+        "remove": 0,
+        "insert": [
+          "                if (browser.Filtering) ApplyProgress(ProgressFilter.All);\n"
+        ]
+      }
+    ]
+  },
+  "UI/SavePanel.cs": {
+    "result": "46caaa61d97a23da0143b6dfb66eec3d9742354d6223c0dde2a99d8856a90a6f",
+    "source": "46caaa61d97a23da0143b6dfb66eec3d9742354d6223c0dde2a99d8856a90a6f"
+  },
+  "UI/SettingsPanel.cs": {
+    "result": "40fbd421fcc45eb2358c48380ecc8bc19fd64d369608c3560df9687bf6003f14",
+    "source": "40fbd421fcc45eb2358c48380ecc8bc19fd64d369608c3560df9687bf6003f14"
+  },
+  "UI/SourceBar.cs": {
+    "result": "5f79d0376f24ddafb0638a04ce0d1a11fe769b8b2dccfa0470276a1ac6800734",
+    "source": "363f1666add793b8befd583de96355ab0780491ce4d4fef4b83ca2a6189dde49",
+    "edits": [
+      {
+        "line": 230,
+        "remove": 0,
+        "insert": [
+          "                        selectOnUp=browser.GuestView?null:progressButton,\n"
+        ]
+      }
+    ]
+  },
+  "UI/StarStrip.cs": {
+    "result": "d4eff6adb0dd37642146ce573ec8461977bb2fb8fbd7a7ea558741c9f2c9f15c"
+  },
+  "UI/StoryEntry.cs": {
+    "result": "c3b3f9352652ed8d1c76a9ccabc18ce8e88d6fa6b369c842b39c67d53b4c658a",
+    "source": "c3b3f9352652ed8d1c76a9ccabc18ce8e88d6fa6b369c842b39c67d53b4c658a"
+  },
+  "UI/TeamPanel.cs": {
+    "result": "f7d00ea1a91feeb66cad2b0ab28e6b85a071b60d8b55b050b27761876fcb28d0",
+    "source": "f7d00ea1a91feeb66cad2b0ab28e6b85a071b60d8b55b050b27761876fcb28d0"
+  },
+  "UI/VersionTable.cs": {
+    "result": "256c18b4326988af39345036f2b4dcde32847516f639769f692e858b9e43aa1f",
+    "source": "256c18b4326988af39345036f2b4dcde32847516f639769f692e858b9e43aa1f"
+  }
+}

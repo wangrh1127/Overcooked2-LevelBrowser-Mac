@@ -1,0 +1,6 @@
+.build/
+bin/
+upstream/
+*.dll
+.DS_Store
+__pycache__/
